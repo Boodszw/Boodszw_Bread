@@ -115,11 +115,11 @@
   },
   "on-chain-monitor": {
     "last_status": "failed",
-    "last_failed": "2026-12-24T14:25:11Z",
-    "total_runs": 2710,
+    "last_failed": "2026-12-24T20:04:30Z",
+    "total_runs": 2711,
     "total_successes": 0,
-    "total_failures": 2710,
-    "consecutive_failures": 2710,
+    "total_failures": 2711,
+    "consecutive_failures": 2711,
     "success_rate": 0,
     "last_error": "s\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subty",
     "last_dispatch": "2026-05-27T12:02:42Z"
