@@ -126,11 +126,11 @@
   },
   "monitor-polymarket": {
     "last_status": "failed",
-    "last_failed": "2026-12-25T23:19:10Z",
-    "total_runs": 2755,
+    "last_failed": "2026-12-26T03:07:34Z",
+    "total_runs": 2756,
     "total_successes": 0,
-    "total_failures": 2755,
-    "consecutive_failures": 2755,
+    "total_failures": 2756,
+    "consecutive_failures": 2756,
     "success_rate": 0,
     "last_error": "s\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subty",
     "last_dispatch": "2026-05-27T12:02:42Z"
