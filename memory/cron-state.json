@@ -148,11 +148,11 @@
   },
   "cost-report": {
     "last_status": "failed",
-    "last_failed": "2026-12-30T02:30:47Z",
-    "total_runs": 2613,
+    "last_failed": "2026-12-30T09:44:29Z",
+    "total_runs": 2614,
     "total_successes": 0,
-    "total_failures": 2613,
-    "consecutive_failures": 2613,
+    "total_failures": 2614,
+    "consecutive_failures": 2614,
     "success_rate": 0,
     "last_error": "s\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subty"
   }
