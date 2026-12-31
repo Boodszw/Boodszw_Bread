@@ -82,11 +82,11 @@
   },
   "token-alert": {
     "last_status": "failed",
-    "last_failed": "2026-12-31T03:08:11Z",
-    "total_runs": 2409,
+    "last_failed": "2026-12-31T10:39:07Z",
+    "total_runs": 2410,
     "total_successes": 0,
-    "total_failures": 2409,
-    "consecutive_failures": 2409,
+    "total_failures": 2410,
+    "consecutive_failures": 2410,
     "success_rate": 0,
     "last_error": "s\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subty",
     "last_dispatch": "2026-05-27T12:02:42Z"
