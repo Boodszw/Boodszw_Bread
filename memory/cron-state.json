@@ -137,11 +137,11 @@
   },
   "token-report": {
     "last_status": "failed",
-    "last_failed": "2027-01-01T11:57:37Z",
-    "total_runs": 2791,
+    "last_failed": "2027-01-01T19:21:46Z",
+    "total_runs": 2792,
     "total_successes": 0,
-    "total_failures": 2791,
-    "consecutive_failures": 2791,
+    "total_failures": 2792,
+    "consecutive_failures": 2792,
     "success_rate": 0,
     "last_error": "s\":0,\"completed\":0,\"failed\":0,\"killed\":{\"parent\":0,\"user\":0,\"system\":0},\"refused\":{\"depth_limit\":0,\"concurrency_limit\":0,\"budget\":0},\"by_type\":{}},\"safety_stops\":0,\"is_error\":true,\"num_turns\":1,\"subty",
     "last_dispatch": "2026-05-27T12:02:42Z"
